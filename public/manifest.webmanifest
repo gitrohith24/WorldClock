@@ -1,0 +1,17 @@
+{
+  "name": "WorldClock — One World. Every Time Zone. Connected in Real Time.",
+  "short_name": "WorldClock",
+  "description": "Global world clock, 3D Earth & Solar Space, weather forecasts, moon phases, eclipses, meeting planner, team heatmap, and developer time utilities.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#101827",
+  "theme_color": "#5685F7",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
